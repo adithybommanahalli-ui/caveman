@@ -329,3 +329,15 @@ They compose: **cavekit** orchestrates the build, **caveman** compresses what th
 ## License
 
 MIT — free like mass mammoth on open plain.
+
+---
+
+## About this fork
+
+This repository is a fork of [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman).
+
+Compare the [skill definitions](skills/) with the [evaluation cases](evals/) to see what each mode is meant to do. The [benchmarks](benchmarks/) document the separate question of how much text the modes save.
+
+## Author of the fork notes
+
+Aditya Basavaraj
